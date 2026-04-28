@@ -1,0 +1,12 @@
+{
+  "name": "payflex-bot",
+  "version": "1.0.0",
+  "description": "PayFlex Telegram Bot",
+  "main": "simple-bot.js",
+  "scripts": {
+    "start": "node simple-bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.12.2"
+  }
+}
